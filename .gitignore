@@ -1,0 +1,27 @@
+# Xcode
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Build folders
+Builds/MacOSX/build/
+Builds/MacOSX/DerivedData/
+Builds/**/build/
+Builds/**/DerivedData/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# JUCE
+JuceLibraryCode/
+*.jucer.bak
+
+# Build script output
+build_and_install_vst3.sh
